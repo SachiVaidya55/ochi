@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+*{box-sizing: border-box;}
+
+@font-face {
+  font-family: 'FoundersGroteskXCond';
+  src: url('/fonts/FoundersGroteskXCond-Lt.otf') format('truetype');
+}
